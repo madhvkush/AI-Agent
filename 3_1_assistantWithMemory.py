@@ -1,4 +1,4 @@
-# filename : 3_assistantWithMemory.py
+# filename : 3_1_assistantWithMemory.py
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
